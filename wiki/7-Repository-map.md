@@ -1,6 +1,6 @@
 # 7. Repository map
 
-[← Reading the results](6-Reading-the-results.md) · [Home](Home.md)
+[← Reading the results](6-Reading-the-results.md) · next: [Using your own data →](8-Using-your-own-data.md)
 
 ## Top level
 
@@ -43,6 +43,16 @@ The code is identical to the code that produced the article; only
 | `synthetic/privacy_report.md` | result of the privacy check |
 | `synthetic/extract_spec.R`, `public_spec.R`, `check_privacy.R` | steps run once on the real data (documentation only) |
 | `translations/` | English translations of German synthetic example responses |
+
+## `own_data/`: the pipeline on your own data
+
+| Path | Content |
+|---|---|
+| `settings.R` | describes your data (the only file to edit) |
+| `run_own_data.R` | runs the analysis on your data |
+| `setup.R` | adds your data to the pipeline as the dataset "OWN" |
+| `example_data.csv` | example: the synthetic APEQ data as a plain CSV file |
+| `output/` | created by the run (embeddings, results, summary; not in the repository) |
 
 ## `tex/`: the synthetic manuscript
 

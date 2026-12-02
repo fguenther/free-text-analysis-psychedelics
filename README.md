@@ -137,6 +137,7 @@ availability statement of the article.
 | `R/figures.R`, `R/export_tex.R` | figures, tables and numbers for the manuscript |
 | `synthetic/` | the synthetic data and how they were made |
 | `translations/` | English translations of the German synthetic example responses |
+| `own_data/` | the pipeline on your own data (see [the wiki](wiki/8-Using-your-own-data.md)) |
 | `renv.lock`, `requirements.txt` | R and Python package versions |
 | `LICENSE`, `LICENSE-CC-BY-4.0.md` | licences (see below) |
 | `tex/` | manuscript, bibliography, pipeline figure, `generated/` |

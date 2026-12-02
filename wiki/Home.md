@@ -43,6 +43,7 @@ The same pipeline is shown in Figure 1 of the article ([`tex/workflow.pdf`](../t
 5. [Reproducing the analysis](5-Reproducing-the-analysis.md): what you need, how to run it, how long it takes
 6. [Reading the results](6-Reading-the-results.md): the two manuscripts, the colours, how numbers get into the text
 7. [Repository map](7-Repository-map.md): which file does what
+8. [Using the pipeline on your own data](8-Using-your-own-data.md): test whether the free-text responses in your study add predictive information
 
 ## Two versions of the manuscript
 

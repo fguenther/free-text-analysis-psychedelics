@@ -21,3 +21,8 @@ results/
 
 # sync bookkeeping of the authors (tools/sync_publish.R in the private repository)
 .sync_manifest
+
+# own data (own_data/run_own_data.R): your data files and the output stay local
+own_data/output/
+own_data/*.csv
+!own_data/example_data.csv

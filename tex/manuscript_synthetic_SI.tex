@@ -32,7 +32,7 @@
 \newcommand{\resword}[1]{\res{#1}}
 \newcommand{\resnum}[3]{#3}
 
-\title{Supplemental Material for: Free-text responses improve prediction of mental health outcomes after psychedelic experiences}
+\title{Supplemental Material for: Do free-text responses add predictive information beyond questionnaires? A text-embedding pipeline for testing incremental validity}
 \authorsnames[1,1,{1,2},1,{1,2},{1,2,*},{1,2,*}]{{Fritz G\"unther},{Mathis Parent-Couture},{Abdo Uyar},{Klara Wieczorke},{Ulrike Lueken},{Ricarda Evens},{Max Wolff}}
 \authorsaffiliations{{Department of Psychology, Humboldt-Universit\"at zu Berlin, Berlin, Germany},{German Center for Mental Health (DZPG), partner site Berlin-Potsdam, Berlin, Germany}}
 
@@ -86,34 +86,7 @@ Figure~\ref{fig:sweeps-e5} presents the cross-validated $R^2$ for all elastic ne
 \end{figure}
     
 
-\section{Note S2: Example responses in the GCMQ data}
-
-Table~\ref{tab:examples_GCMQ} presents the example responses discussed in the main text for the GCMQ data (moved here from the main text for reasons of space).
-
-\begingroup\footnotesize
-\begin{longtable}{p{12cm}rr}
-\caption{The \res{set.examples} responses in the GCMQ dataset for which \change{held-out} prediction of well-being (WEMWBS) improved most when text-embedding predictors of the "mental health"-response were added (\emph{improvement}), alongside the change in the predicted value (\emph{shift}). Negative shift values are displayed in boldface.}
-\label{tab:examples_GCMQ}\\
-
-\hline
-
-Response (mental health) & Improvement & Shift \\
-\hline
-\endfirsthead
-
-\hline
-Response (mental health) & Improvement & Shift \\
-\hline
-\endhead
-
-\multicolumn{3}{p{14cm}}{\textit{Note.} $^{\dagger}$Response originally given in German and translated into English for this table; text embeddings, improvement, and shift values are based on the original German response. [...] marks a word missing in the original response.} \\
-\endlastfoot
-
-\input{generated/tab_examples_e5_GCMQ_WEMWBS_en}
-\end{longtable}
-\endgroup
-
-\section{Note S3: Available variables not used in the analyses}
+\section{Note S2: Available variables not used in the analyses}
 
 % describes only the original data: red, as \synthmismatch (which cannot span paragraphs)
 {\color{red}The original studies assessed more variables than those entering our analyses (see the Method section of the main text for the variables that were used, and the original publications for the complete set of measures). The following main groups of available variables were not used. Not listed are survey metadata (e.g., completion times), the individual items of questionnaires that entered the analyses as scale or factor scores, and free-text fields other than the analysed responses.
